@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Chi tiết nhân viên</title>
+</head>
+<body>
+<h2>Thông tin nhân viên (POJO Binding)</h2>
+<p>Mã NV: <b th:text="${nhanVienDon.id}"></b></p>
+<p>Họ tên: <b th:text="${nhanVienDon.name}"></b></p>
+<p>Lương: <b th:text="${nhanVienDon.salary}"></b> $</p>
+
+<hr>
+<a href="/employee-list">Xem danh sách nhân viên (Thử thách)</a>
+</body>
+</html>
